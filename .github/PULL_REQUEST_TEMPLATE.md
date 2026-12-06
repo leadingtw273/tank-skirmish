@@ -1,6 +1,6 @@
 # 目的與授權
 
-- 本輪授權引用：[ITERATION.md](../docs/agent-collab/ITERATION.md)，2026-10-05 管理切換。
+- 本輪授權引用：[ITERATION.md](../docs/team-collab/ITERATION.md)，2026-10-05 管理切換。
 - Linear 工單／負責人：待設定。
 - 目標、變更與範圍：管理入口導入；填寫本 PR 實際文件範圍與 AC 對照。
 - Base branch：`main`（本輪管理文件 PR）；新產品輪次須依當輪授權。

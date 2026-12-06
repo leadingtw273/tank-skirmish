@@ -1,6 +1,6 @@
 # Host-managed settings
 
-現役管理使用 [AgentCollab 入口](../AGENTS.md)。代理不得在未明確核可的工作中自行修改 root、`.github/` 或 `.agent-team/`；受控設定與素材／CI 安全邊界仍有效。2026-10-05 管理切換的明確例外只涵蓋八個管理入口與必要管理說明，見 [本輪授權](agent-collab/ITERATION.md)。
+現役管理使用 [team-collab 入口](../AGENTS.md)。代理不得在未明確核可的工作中自行修改 root、`.github/` 或 `.agent-team/`；受控設定與素材／CI 安全邊界仍有效。2026-10-05 管理切換的明確例外只涵蓋八個管理入口與必要管理說明，見 [本輪授權](agent-collab/ITERATION.md)。
 
 ## Host 管理的檔案
 

@@ -1,10 +1,12 @@
-# Agent Collab 共同協作規則
+# team-collab 共同協作規則
 
 版本：0.1.0。每位人員與自己的主 agent 互動；主 agent 代表該人員協調與執行，沒有中央 Controller。
 
+（2026-12-07 系統由 Agent Collab 改名 team-collab，目錄改為 `docs/team-collab/`；規則內容未變，升級至 0.4.0 另案處理）
+
 ## 共同入口與事實來源
 
-安裝後，從 repo 根的 `AGENTS.md` 開始。先讀 `docs/agent-collab/PROJECT.md`、`ITERATION.md` 與本規則。
+安裝後，從 repo 根的 `AGENTS.md` 開始。先讀 `docs/team-collab/PROJECT.md`、`ITERATION.md` 與本規則。
 
 | 位置 | 以這裡的內容為準 |
 | --- | --- |

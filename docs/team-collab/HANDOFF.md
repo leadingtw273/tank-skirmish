@@ -84,7 +84,7 @@ leadi 新裁決：全地圖大量生成有效能問題；先只鋪主世界坦�
 
 ```text
 請依這個 repo 的真實共享檔案與平台紀錄接手我的工作：
-1. 讀根 AGENTS.md、docs/agent-collab/PROJECT.md、ITERATION.md、WORKFLOW.md，
+1. 讀根 AGENTS.md、docs/team-collab/PROJECT.md、ITERATION.md、WORKFLOW.md，
    再讀 docs/features/tank-occlusion.md 的本次親測回饋與有限 AC。
 2. 查 Linear LEA-194／LEA-195、現有 PR、目前 branch／工作樹與版本；
    本次基線及目標分支以 ITERATION 為準，PROJECT 管理輪快照保留為歷史。

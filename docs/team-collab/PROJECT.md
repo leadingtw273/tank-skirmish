@@ -1,6 +1,6 @@
 # Tank Skirmish
 
-套件來源版本：`0.1.0`。現役開發管理採 AgentCollab；本檔記專案事實，不新增產品開發授權。當輪管理切換見 [ITERATION.md](ITERATION.md)。
+套件來源版本：`0.1.0`。現役開發管理採 team-collab；本檔記專案事實，不新增產品開發授權。當輪管理切換見 [ITERATION.md](ITERATION.md)。
 
 | 最少必要設定 | 內容 |
 | --- | --- |
@@ -20,7 +20,7 @@
 
 先讀 [HANDOFF.md](HANDOFF.md)、[ITERATION.md](ITERATION.md) 與 [WORKFLOW.md](WORKFLOW.md)。每人與自己的互動代理協作，Linear 記工單／依賴／範圍／進度，GitHub 記版本／PR／CI／review／merge；沒有新的中央 Controller。
 
-`agent-team/review` 是保留的 required context 名稱；切換後由 AgentCollab 的一次性 publisher 在核對同一 PR Head 的獨立 review 與證據後發布，不能依賴舊 Job／dispatcher。名稱相容不代表舊自動派工仍現役，也不能以 Markdown、評論或自我審查取代平台 status。publisher 可用性與本次 Head 成功 status 均要實際核對；尚未核對不得宣稱 gate 已滿足或 bypass。
+`agent-team/review` 是保留的 required context 名稱；切換後由 team-collab 的一次性 publisher 在核對同一 PR Head 的獨立 review 與證據後發布，不能依賴舊 Job／dispatcher。名稱相容不代表舊自動派工仍現役，也不能以 Markdown、評論或自我審查取代平台 status。publisher 可用性與本次 Head 成功 status 均要實際核對；尚未核對不得宣稱 gate 已滿足或 bypass。
 
 `.agent-team/project.json` 保留作 legacy registration／來源證據，不是新管理流程的授權來源。驗證命令與安全要求保留，以 repo 實際版本、當輪授權及平台現況為準。
 
